@@ -5,6 +5,8 @@
 
 **Category 1 (VAL/GC): VALORANT Tactical Scouting, Utility Placement, & Operator Profiler** — Cloud9 × JetBrains: Sky's The Limit 2026.
 
+**Demo video (2:37):** https://youtu.be/K3K1szSNb2o
+
 ![VODless Read Board](shots/01_read_board_1440.png)
 
 ---
