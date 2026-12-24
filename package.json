@@ -1,0 +1,14 @@
+{
+  "name": "vodless",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "VODless — VALORANT pre-match scouting & read board (Cloud9 x JetBrains: Sky's The Limit 2026, Category 1). Static web app, zero dependencies.",
+  "license": "MIT",
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "demo-data": "python3 scripts/generate_demo_data.py",
+    "export-grid": "python3 scripts/export_grid_feed.py",
+    "test:app": "python3 tests/run_app_check.py"
+  }
+}

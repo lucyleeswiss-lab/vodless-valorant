@@ -1,0 +1,171 @@
+{
+  "results": [
+    {
+      "name": "title",
+      "ok": true,
+      "detail": "VODless \u2014 VALORANT pre-match scouting & read board"
+    },
+    {
+      "name": "demo badge",
+      "ok": true,
+      "detail": "DEMO DATA \u00b7 SYNTHETIC"
+    },
+    {
+      "name": "reads generated (default Northwind)",
+      "ok": true,
+      "detail": "10 reads"
+    },
+    {
+      "name": "kpi cards = 6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "coverage 18 games / 397 rounds",
+      "ok": true,
+      "detail": "{'series': 6, 'games': 18, 'rounds': 397, 'maps': ['ascent', 'split', 'sunset'], 'dateRange': {'from': '2026-11-03', 'to': '2026-11-23'}}"
+    },
+    {
+      "name": "utility hotspot rows",
+      "ok": true,
+      "detail": "14 rows"
+    },
+    {
+      "name": "utility map markers",
+      "ok": true,
+      "detail": "6 markers"
+    },
+    {
+      "name": "trapwire filter rows",
+      "ok": true,
+      "detail": "9 rows"
+    },
+    {
+      "name": "hotspot detail appears",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "hotspot detail has counter",
+      "ok": true,
+      "detail": "Trapwire \u00b7 A Main Sunset CASTS HERE 18 72% of Trapwire casts ROUNDS 18 rounds with a cast here SIDE defense \u00d716 \u00b7 attack"
+    },
+    {
+      "name": "map filter -> Ascent",
+      "ok": true,
+      "detail": "CATEGORY 1 \u00b7 BLUEPRINT 1 Utility Placement Engine  Where Northwind VG puts place"
+    },
+    {
+      "name": "dots mode active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "operator view renders donut",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "operator KPI cards = 6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "holder filter works",
+      "ok": true,
+      "detail": "nw_ch"
+    },
+    {
+      "name": "flow renders sections",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flow KPI cards = 6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "brief title",
+      "ok": true,
+      "detail": "Pre-Match Scouting Brief: Northwind VG"
+    },
+    {
+      "name": "brief read cards",
+      "ok": true,
+      "detail": "7"
+    },
+    {
+      "name": "copy markdown contains note",
+      "ok": true,
+      "detail": "4967 chars"
+    },
+    {
+      "name": "download markdown",
+      "ok": true,
+      "detail": "vodless-brief-northwind-vg-2026-12-24.md"
+    },
+    {
+      "name": "self team option exists",
+      "ok": true,
+      "detail": "{'v': 't_c9', 't': 'Cloud9 (self-scout) \u00b7 397R'}"
+    },
+    {
+      "name": "self-scout overview",
+      "ok": true,
+      "detail": "Cloud9 self-scout"
+    },
+    {
+      "name": "self-scout reads",
+      "ok": true,
+      "detail": "11"
+    },
+    {
+      "name": "GRID export loaded badge",
+      "ok": true,
+      "detail": "GRID EXPORT \u00b7 LOCAL"
+    },
+    {
+      "name": "GRID export coverage",
+      "ok": true,
+      "detail": "{'series': 1, 'games': 2, 'rounds': 49, 'maps': ['fracture', 'lotus'], 'dateRange': {'from': '2025-01-18', 'to': '2025-01-18'}}"
+    },
+    {
+      "name": "GRID export rounds parsed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GRID export teams",
+      "ok": true,
+      "detail": "NRG,Cloud9"
+    },
+    {
+      "name": "GRID export utility renders fallback map",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GRID export operator view",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GRID export operator has rounds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no console errors",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": []
+}

@@ -1,0 +1,21 @@
+# Sky's The Limit 2026 hackathon GRID data is licensed and must never be committed.
+# Clone the starter repo NEXT TO this project (see README) and point scripts at it.
+stl-hackathon-2026-grid-starter/
+_grid_probe/
+_derived/
+_grid_local/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+
+# local tooling
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+
+# video builds (hosted on YouTube)
+video/
+

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "note": "Original schematic floorplans drawn for VODless (approximate, not to scale, not Riot artwork). Coordinates are normalized 0-1000 within each map's GRID bounds (x right, y down; defender spawn at the top). Callouts are simplified.",
+  "maps": {
+    "ascent": {
+      "name": "Ascent",
+      "callouts": [
+        { "id": "def_spawn", "name": "Defender Spawn", "role": "spawn", "site": null, "rect": [430, 20, 590, 120] },
+        { "id": "b_link", "name": "B Market", "role": "link", "site": "B", "rect": [340, 130, 430, 300] },
+        { "id": "a_link", "name": "A Wine", "role": "link", "site": "A", "rect": [560, 130, 660, 300] },
+        { "id": "a_site", "name": "A Site", "role": "site", "site": "A", "rect": [660, 170, 920, 390] },
+        { "id": "b_site", "name": "B Site", "role": "site", "site": "B", "rect": [80, 170, 340, 390] },
+        { "id": "mid_top", "name": "Mid Market", "role": "mid", "site": null, "rect": [430, 150, 560, 380] },
+        { "id": "b_entry", "name": "B Lane", "role": "entry", "site": "B", "rect": [200, 390, 340, 480] },
+        { "id": "mid", "name": "Mid Courtyard", "role": "mid", "site": null, "rect": [430, 380, 640, 640] },
+        { "id": "a_entry", "name": "A Garden", "role": "entry", "site": "A", "rect": [660, 390, 800, 480] },
+        { "id": "b_main", "name": "B Main", "role": "main", "site": "B", "rect": [120, 480, 280, 860] },
+        { "id": "a_main", "name": "A Main", "role": "main", "site": "A", "rect": [720, 480, 880, 860] },
+        { "id": "att_spawn", "name": "Attacker Spawn", "role": "spawn", "site": null, "rect": [400, 880, 600, 970] }
+      ]
+    },
+    "split": {
+      "name": "Split",
+      "callouts": [
+        { "id": "def_spawn", "name": "Defender Spawn", "role": "spawn", "site": null, "rect": [430, 20, 590, 120] },
+        { "id": "b_link", "name": "B Heaven", "role": "link", "site": "B", "rect": [340, 130, 430, 300] },
+        { "id": "a_link", "name": "A Rafters", "role": "link", "site": "A", "rect": [560, 130, 660, 300] },
+        { "id": "a_site", "name": "A Site", "role": "site", "site": "A", "rect": [660, 170, 920, 390] },
+        { "id": "b_site", "name": "B Site", "role": "site", "site": "B", "rect": [80, 170, 340, 390] },
+        { "id": "mid_top", "name": "Mid Mail", "role": "mid", "site": null, "rect": [430, 150, 560, 380] },
+        { "id": "b_entry", "name": "B Garage", "role": "entry", "site": "B", "rect": [200, 390, 340, 480] },
+        { "id": "mid", "name": "Mid", "role": "mid", "site": null, "rect": [430, 380, 640, 640] },
+        { "id": "a_entry", "name": "A Ramps", "role": "entry", "site": "A", "rect": [660, 390, 800, 480] },
+        { "id": "b_main", "name": "B Main", "role": "main", "site": "B", "rect": [120, 480, 280, 860] },
+        { "id": "a_main", "name": "A Main", "role": "main", "site": "A", "rect": [720, 480, 880, 860] },
+        { "id": "att_spawn", "name": "Attacker Spawn", "role": "spawn", "site": null, "rect": [400, 880, 600, 970] }
+      ]
+    },
+    "sunset": {
+      "name": "Sunset",
+      "callouts": [
+        { "id": "def_spawn", "name": "Defender Spawn", "role": "spawn", "site": null, "rect": [430, 20, 590, 120] },
+        { "id": "b_link", "name": "B Market", "role": "link", "site": "B", "rect": [340, 130, 430, 300] },
+        { "id": "a_link", "name": "A Link", "role": "link", "site": "A", "rect": [560, 130, 660, 300] },
+        { "id": "a_site", "name": "A Site", "role": "site", "site": "A", "rect": [660, 170, 920, 390] },
+        { "id": "b_site", "name": "B Site", "role": "site", "site": "B", "rect": [80, 170, 340, 390] },
+        { "id": "mid_top", "name": "Mid Tiles", "role": "mid", "site": null, "rect": [430, 150, 560, 380] },
+        { "id": "b_entry", "name": "B Boba", "role": "entry", "site": "B", "rect": [200, 390, 340, 480] },
+        { "id": "mid", "name": "Mid Courtyard", "role": "mid", "site": null, "rect": [430, 380, 640, 640] },
+        { "id": "a_entry", "name": "A Elbow", "role": "entry", "site": "A", "rect": [660, 390, 800, 480] },
+        { "id": "b_main", "name": "B Main", "role": "main", "site": "B", "rect": [120, 480, 280, 860] },
+        { "id": "a_main", "name": "A Main", "role": "main", "site": "A", "rect": [720, 480, 880, 860] },
+        { "id": "att_spawn", "name": "Attacker Spawn", "role": "spawn", "site": null, "rect": [400, 880, 600, 970] }
+      ]
+    }
+  }
+}
