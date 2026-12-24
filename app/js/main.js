@@ -848,7 +848,7 @@ function bindStatic() {
   document.addEventListener('mouseover', (e) => {
     const el = e.target.closest?.('[data-tip]');
     if (!el) return;
-    tip.innerHTML = el.dataset.tip.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+    tip.textContent = el.dataset.tip;
     tip.style.display = 'block';
   });
   document.addEventListener('mousemove', (e) => {
